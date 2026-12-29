@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark scheme page/surface and blue primary (mirrors ui/theme/Palette.kt, blue tone 80). -->
+    <color name="lenmus_background">#10131A</color>
+    <color name="lenmus_accent">#ABC7FF</color>
+</resources>

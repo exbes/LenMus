@@ -1,0 +1,4 @@
+Jump3r 1.0.5 - LAME MP3 encoder (Java port)
+Copyright The L.A.M.E. project and contributors, Ken Handel, Vadym Vikulin, Hanns Holger Rutz.
+LGPL 2.1 or later. See LGPL-2.1.txt. Provided without warranty.
+Unmodified source https://repo.maven.apache.org/maven2/de/sciss/jump3r/1.0.5/jump3r-1.0.5-sources.jar
